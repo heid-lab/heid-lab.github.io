@@ -51,6 +51,11 @@ export const news: NewsItem[] = [
   */
   {
     date: "2026-12",
+    title: "Giulia is back once more",
+    body: 'Good news: Giulia is coming back to TU Wien for another round of research on excited states. Welcome back, Giulia!'
+  },
+  {
+    date: "2026-12",
     title: "Sebastian continues as a Ph.D. student",
     body: 'Fresh off his master\'s defense, Sebastian is staying with us for his Ph.D.! He will keep investigating the prediction of enzymatic reactions and their conditions.'
   },
@@ -63,6 +68,14 @@ export const news: NewsItem[] = [
     date: "2026-12",
     title: "Stephie returns to the lab",
     body: 'Stephie just can\'t stay away and is joining us again for another stint of research. Great to have you back, Stephie!'
+  },
+   {
+    date: "2026-12",
+    title: "Clara joins the group",
+    body: 'One more new face before the year is over! Please welcome:' +
+      '<ul>' +
+      '<li><strong>Clara</strong> — joining for a research internship with Jasper about comparative reaction property prediction</li>' +
+      '</ul>'
   },
   {
     date: "2026-11-16",
