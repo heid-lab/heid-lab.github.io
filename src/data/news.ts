@@ -33,34 +33,42 @@ export interface NewsItem {
 }
 export const news: NewsItem[] = [
   /*
+   {
+    date: "2027-01",
+    title: "A new student joins the group",
+    body: 'One more new face before the year is over! Please welcome:' +
+      '<ul>' +
+      '<li><strong>Clara</strong> — joining for a research internship with Jasper about comparative reaction property prediction</li>' +
+      '</ul>'
+  },
+  */
+  /*
   {
     date: "2026-12-10",
     title: "Christmas Party at the Heid Lab",
     body: 'Another great year at the Heid Lab is in the books, and of course we had to celebrate! Good food, drinks and even better company made for a wonderful evening to look back on everything we achieved and to look ahead to the new year. The highlight: the very first official Heid Lab awards, handed out to our most outstanding members!'
   },
   */
-  /*
   {
     date: "2026-12",
     title: "Giulia is back once more",
     body: 'Good news: Giulia is coming back to TU Wien for another round of research on excited states. Welcome back, Giulia!'
   },
-  */
-  /* Not yet happened: uncomment once Sebastian has started his Ph.D.
   {
     date: "2026-12",
     title: "Sebastian continues as a Ph.D. student",
     body: 'Fresh off his master\'s defense, Sebastian is staying with us for his Ph.D.! He will keep investigating the prediction of enzymatic reactions and their conditions.'
   },
-  */
-  /*
+  {
+    date: "2026-12",
+    title: "Giulia is back once more",
+    body: 'Good news: Giulia is coming back to TU Wien for another round of research on excited states. Welcome back, Giulia!'
+  },
   {
     date: "2026-12",
     title: "Stephie returns to the lab",
     body: 'Stephie just can\'t stay away and is joining us again for another stint of research. Great to have you back, Stephie!'
   },
-  */
-  /*
    {
     date: "2026-12",
     title: "Clara joins the group",
@@ -69,7 +77,6 @@ export const news: NewsItem[] = [
       '<li><strong>Clara</strong> — joining for a research internship with Jasper about comparative reaction property prediction</li>' +
       '</ul>'
   },
-  */
   {
     date: "2026-11-16",
     title: "Sebastian successfully defends his master's thesis",
@@ -77,7 +84,7 @@ export const news: NewsItem[] = [
     images: [
       { src: "imgs/news/2026-11-16-Sebastian_Defense_1.jpeg", alt: "Sebastian presenting his master's thesis" },
       { src: "imgs/news/2026-11-16-Sebastian_Defense_2.jpeg", alt: "Sebastian and Esther after his defense" },
-      { src: "imgs/news/2026-11-16-Sebastian_Defense_3.jpeg", alt: "Sebastian and Jasper after his defense" }
+      { src: "imgs/news/2026-11-16-Sebastian_Defense_3.jpeg", alt: "Sebastian and Jasper after his defense", gallery: false}
     ]
   },
   {
@@ -228,7 +235,7 @@ export const news: NewsItem[] = [
   },
   {
     date: "2026-04",
-    title: "A new student joining the group",
+    title: "A new student joins the group",
     body: 'We\'re excited to welcome a new student to the lab this spring:' +
       '<ul>' +
       '<li><strong>Marton</strong> — joining for a research internship with Jasper</li>' +
@@ -279,7 +286,7 @@ export const news: NewsItem[] = [
     images: [
       { src: "imgs/news/2026-03-stephi-1.jpeg", alt: "Stephie's master's thesis defense" },
       { src: "imgs/news/2026-03-stephi-2.jpeg", alt: "Stephie and Esther after her defense" },
-      { src: "imgs/news/2026-03-stephi-3.jpeg", alt: "Stephie and Jasper after her defense" }
+      { src: "imgs/news/2026-03-stephi-3.jpeg", alt: "Stephie and Jasper after her defense", gallery: false}
     ]
   },
   {
@@ -287,6 +294,13 @@ export const news: NewsItem[] = [
     title: "Group Seminar becomes the Seminar Course “Interdisciplinary Foundations of Deep Learning in Chemistry”",
     body: 'After the great success of the group seminar in teaching us each other\'s basics, the series is relabeled <a href="/teaching/interdisciplinary-foundations">“Interdisciplinary Foundations of Deep Learning in Chemistry”</a> and will include invited talks henceforth, with the option to open it up to students outside the group in the future.'
   },
+  /*
+  {
+    date: "2026-01",
+    title: "Giulia joins the group as a Ph.D. student",
+    body: 'We are happy to welcome Giulia, as our first visiting Ph.D. student. She is coming to us from the group of Prof. XXX in XXX. Welcome, Giulia!'
+  },
+  */
   {
     date: "2025-12-01",
     title: "Esther is a finalist of the Dream Chemistry Award",
@@ -312,7 +326,7 @@ export const news: NewsItem[] = [
   },
   {
     date: "2025-10",
-    title: "A new student joining the group",
+    title: "A new student joins the group",
     body: 'We\'re excited to welcome a new student to the lab this fall:' +
       '<ul>' +
       '<li><strong>Florentin</strong> — joining for a research internship with Jasper</li>' +
@@ -438,7 +452,7 @@ export const news: NewsItem[] = [
   },
   {
     date: "2024-11",
-    title: "A new student joining the group",
+    title: "A new student joins the group",
     body: 'We\'re excited to welcome a new student to the lab this fall:' +
       '<ul>' +
       '<li><strong>Max</strong> — joining for a research internship about making data usable for chemical reaction machine learning</li>' +
