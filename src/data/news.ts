@@ -50,6 +50,17 @@ export const news: NewsItem[] = [
   },
   */
   {
+    date: "2026-12-02",
+    title: "Esther receives the Dr. Ernst Fehrer Prize",
+    body: 'Esther has been awarded the Dr. Ernst Fehrer Prize, which TU Wien gives every year to young researchers for particularly innovative technical research. The prize recognizes her work at the interface of chemistry and AI: combining machine learning with quantum chemistry to predict chemical reactivity, transition states, and reaction pathways. We came to celebrate with her (and to strike a pose or two with the certificate). Congratulations, Esther, we are so proud of you! Very well deserved. Read the full article <a href="https://www.tuwien.at/tu-wien/aktuelles/news/news/chemie-trifft-ki-esther-heid-erhaelt-fehrer-preis">here</a> (in German).',
+    images: [
+      { src: "imgs/news/2026-12-02-Fehrer_Prize_1.jpg", alt: "Esther with members of the Heid Lab, holding the prize certificate", credit: "Klaus Ranger" },
+      { src: "imgs/news/2026-12-02-Fehrer_Prize_2.jpg", alt: "Esther receiving the Dr. Ernst Fehrer Prize certificate at the award ceremony", credit: "Klaus Ranger" },
+      { src: "imgs/news/2026-12-02-Fehrer_Prize_3.jpg", alt: "Esther and members of the Heid Lab striking a playful pose with the prize certificate", credit: "Klaus Ranger" },
+      { src: "imgs/news/2026-12-02-Fehrer_Prize_4.jpg", alt: "Esther giving a speech at the award ceremony", credit: "Klaus Ranger", gallery: false }
+    ]
+  },
+  {
     date: "2026-12",
     title: "Giulia is back once more",
     body: 'Good news: Giulia is coming back to TU Wien for another round of research on excited states. Welcome back, Giulia!'
