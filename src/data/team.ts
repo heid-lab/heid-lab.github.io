@@ -1,14 +1,18 @@
 // The team roster, plus the PI and alumni. This is the only file you edit to
 // add, remove, or reorder people.
 //
+// Within each group, people are listed in the order they joined. The team
+// page shows them in that order, roughly left to right and top to bottom.
+//
 // Member fields:
 //   name      Full name (heading).
 //   role      The line under the name (e.g. "Postdoc · ESPRIT Fellow").
-//   group     Which filter group they belong to: 'postdoc' | 'phd' | 'project'.
+//   group     Which section and filter tab they appear under: 'postdoc'
+//             (Postdoctoral Researchers), 'phd' (Ph.D. Students), or 'project'
+//             (Visiting Researchers & Students).
 //   photo     Filename in imgs/team_members/ (omit to show the initials fallback).
 //   avatar    Optional crop tweak class suffix: 'high' | 'low' | 'top' | 'zoom'
 //             | 'zoom-sm' (maps to team-card-avatar--<suffix>). Omit for default.
-//   colbreak  Set true to force a masonry column break before this card.
 //   bio       One or more paragraphs (each an entry in the array). May contain
 //             HTML. Omit / empty for a placeholder.
 //   links     Social links: any of github, linkedin, scholar (URLs). Omit to hide.
@@ -29,7 +33,6 @@ export interface Member {
   group: Group;
   photo?: string;
   avatar?: 'high' | 'low' | 'top' | 'zoom' | 'zoom-sm';
-  colbreak?: boolean;
   bio?: string[];
   links?: Links;
   photoTodo?: string;
@@ -112,6 +115,22 @@ export const members: Member[] = [
     },
   },
   {
+    name: 'Konstantin Mark',
+    role: 'Ph.D. Student',
+    group: 'phd',
+    photo: 'konstantin-mark.jpg',
+    avatar: 'high',
+    bio: [
+      "Konstantin Alexander Mark is a doctoral researcher working on the mathematical and methodological foundations of generative machine learning for chemical reactions. His research focuses on probabilistic models that generate molecular geometries and reactive structures, particularly flow matching and related stochastic approaches. He investigates how these models can be made more efficient, controllable, and consistent with physical and chemical constraints. He is especially interested in transition-state generation, guided sampling, Schrödinger bridges, and the mathematical principles underlying generative processes. In this role, he helps connect the group's chemical applications to developments in generative modeling, probability theory, and scientific machine learning. In the group, he brings a strongly mathematics-driven perspective to projects at the interface of machine learning, reaction modeling, and computational chemistry.",
+      'Before starting his doctoral research, he studied Technical Mathematics at TU Wien, specializing in functional analysis, numerics, and optimization.',
+    ],
+    links: {
+      github: 'https://github.com/MarkKon',
+      linkedin: 'https://www.linkedin.com/in/konstantin-m-1830a8120/',
+      scholar: 'https://scholar.google.com/citations?user=h9lYVCQAAAAJ&hl=en',
+    },
+  },
+  {
     name: 'Leonard Galustian',
     role: 'Ph.D. Student',
     group: 'phd',
@@ -123,6 +142,19 @@ export const members: Member[] = [
       github: 'https://github.com/galustian',
       linkedin: 'https://www.linkedin.com/in/leonard-galustian/',
       scholar: 'https://scholar.google.com/citations?user=K06liZ4AAAAJ&hl=en',
+    },
+  },
+  {
+    name: 'Leon Ganser',
+    role: 'Ph.D. Student · Shared with Katharina Schröder',
+    group: 'phd',
+    photo: 'leon-ganser.jpg',
+    bio: [
+      'Leon Ganser is a Ph.D. candidate from Germany working under the shared supervision of Katharina Schröder and Esther Heid. He obtained his M.Sc. in Chemistry from the University of Regensburg, where his research focused on photocatalytic transformations. His current doctoral research lies at the interface of asymmetric organocatalysis, high-throughput experimentation, and data-driven reaction development. In particular, he works on the rational design of experimental datasets for asymmetric organocatalytic reactions, with the aim of generating high-quality, machine-learning-ready data for reaction prediction, optimization, and mechanistic insight. His research combines synthetic organic chemistry with automated experimentation and computational approaches to better understand and navigate complex reaction spaces.',
+    ],
+    links: {
+      linkedin: 'https://www.linkedin.com/in/leon-ganser-420154313',
+      scholar: 'https://scholar.google.com/citations?user=tzdHQbEAAAAJ&hl=en',
     },
   },
   {
@@ -155,36 +187,6 @@ export const members: Member[] = [
     },
   },
   {
-    name: 'Konstantin Mark',
-    role: 'Ph.D. Student',
-    group: 'phd',
-    photo: 'konstantin-mark.jpg',
-    avatar: 'high',
-    colbreak: true,
-    bio: [
-      "Konstantin Alexander Mark is a doctoral researcher working on the mathematical and methodological foundations of generative machine learning for chemical reactions. His research focuses on probabilistic models that generate molecular geometries and reactive structures, particularly flow matching and related stochastic approaches. He investigates how these models can be made more efficient, controllable, and consistent with physical and chemical constraints. He is especially interested in transition-state generation, guided sampling, Schrödinger bridges, and the mathematical principles underlying generative processes. In this role, he helps connect the group's chemical applications to developments in generative modeling, probability theory, and scientific machine learning. In the group, he brings a strongly mathematics-driven perspective to projects at the interface of machine learning, reaction modeling, and computational chemistry.",
-      'Before starting his doctoral research, he studied Technical Mathematics at TU Wien, specializing in functional analysis, numerics, and optimization.',
-    ],
-    links: {
-      github: 'https://github.com/MarkKon',
-      linkedin: 'https://www.linkedin.com/in/konstantin-m-1830a8120/',
-      scholar: 'https://scholar.google.com/citations?user=h9lYVCQAAAAJ&hl=en',
-    },
-  },
-  {
-    name: 'Leon Ganser',
-    role: 'Ph.D. Student · Shared with Katharina Schröder',
-    group: 'phd',
-    photo: 'leon-ganser.jpg',
-    bio: [
-      'Leon Ganser is a Ph.D. candidate from Germany working under the shared supervision of Katharina Schröder and Esther Heid. He obtained his M.Sc. in Chemistry from the University of Regensburg, where his research focused on photocatalytic transformations. His current doctoral research lies at the interface of asymmetric organocatalysis, high-throughput experimentation, and data-driven reaction development. In particular, he works on the rational design of experimental datasets for asymmetric organocatalytic reactions, with the aim of generating high-quality, machine-learning-ready data for reaction prediction, optimization, and mechanistic insight. His research combines synthetic organic chemistry with automated experimentation and computational approaches to better understand and navigate complex reaction spaces.',
-    ],
-    links: {
-      linkedin: 'https://www.linkedin.com/in/leon-ganser-420154313',
-      scholar: 'https://scholar.google.com/citations?user=tzdHQbEAAAAJ&hl=en',
-    },
-  },
-  {
     name: 'Maximilian P.-P. Kovar',
     role: 'Ph.D. Student · DOC Fellow',
     group: 'phd',
@@ -200,8 +202,18 @@ export const members: Member[] = [
       scholar: 'https://scholar.google.com/citations?user=hfF4RLYAAAAJ&hl=en',
     },
   },
+  {
+    name: 'Sebastian Pinter',
+    role: 'Ph.D. Student',
+    group: 'phd',
+    photo: 'sebastian-pinter.jpg',
+    avatar: 'high',
+    bio: [
+      "Sebastian Pinter is a Ph.D. student in the Heid Lab, working on the prediction of enzymatic reactions and their conditions. He joined the lab for his master's thesis on generative modeling for enzyme engineering, which he defended in 2026. He received his B.Sc. in Computer Science from TU Graz before moving to Vienna to study Data Science. His interest in computational chemistry and biology was sparked doing small projects such as modeling gene–disease interactions and comparative analysis of mitochondrial genomes of fungi during his studies. Outside of research, he enjoys playing the classical guitar, developing video games, and doing martial arts.",
+    ],
+  },
 
-  // ── Project students ──────────────────────────────────────────────────────
+  // ── Visiting researchers & students ───────────────────────────────────────
   {
     name: 'Anton Zamyatin',
     role: 'Student Assistant',
@@ -219,16 +231,6 @@ export const members: Member[] = [
     },
   },
   {
-    name: 'Sebastian Pinter',
-    role: 'M.Sc. thesis',
-    group: 'project',
-    photo: 'sebastian-pinter.jpg',
-    avatar: 'high',
-    bio: [
-      "Sebastian Pinter is a master's student doing his master's thesis on generative modeling for enzyme engineering as part of the Heid Lab. He received his B.Sc. in Computer Science from TU Graz before moving to Vienna to study Data Science. His interest in computational chemistry and biology was sparked doing small projects such as modeling gene–disease interactions and comparative analysis of mitochondrial genomes of fungi during his studies. While he is not working on his master's thesis, he enjoys playing the classical guitar, developing video games, and doing martial arts.",
-    ],
-  },
-  {
     name: 'Albert Lehninger',
     role: 'B.Sc. thesis',
     group: 'project',
@@ -240,13 +242,40 @@ export const members: Member[] = [
       linkedin: 'https://www.linkedin.com/in/albert-lehninger-b142952a0/',
     },
   },
+  {
+    name: 'Giulia Giugliano',
+    role: 'Visiting Ph.D. Student · University of Bologna · ERC project',
+    group: 'project',
+    photo: 'giulia-giugliano.jpg',
+    avatar: 'zoom-sm',
+    bio: [
+      "Giulia Giugliano studied Chemistry at the University of Bologna in Italy, where she obtained both her bachelor's and master's degrees. Her master's thesis combined computational and experimental approaches to investigate fullerene–protein interactions for photodynamic therapy applications. She then pursued a Ph.D. in Data Science and Computation at the University of Bologna. Her doctoral research integrates molecular mechanics, quantum mechanical methods, and machine learning to accelerate the discovery and development of novel photosensitizers for photodynamic therapy, combining large-scale virtual screening with the prediction of molecular and photophysical properties. During her Ph.D., she spent six months in the research group of Prof. Julia Westermayr at Leipzig University, where she worked on the development of machine learning models for predicting excited-state properties of organic molecules. She subsequently joined the research group of Prof. Esther Heid at TU Wien as a visiting researcher for a month, where she developed a flow-matching approach to predict triplet-state molecular geometries directly from ground-state structures. Her research interests focus on the development and application of machine learning methods for molecular modeling, excited-state chemistry, and computational molecular discovery.",
+    ],
+    links: {
+      github: 'https://github.com/GiuliaGiugliano',
+      scholar: 'https://scholar.google.com/citations?user=46UKFjcAAAAJ&hl=en',
+    },
+  },
+  {
+    name: 'Stephanie Gstoettenmayr',
+    role: 'Project Assistant · ERC project',
+    group: 'project',
+    photo: 'stephanie-gstoettenmayr.jpg',
+    bio: [
+      "Stephanie returned to the lab in December 2026 as a project assistant, working on machine-learning surrogates for combustion chemistry. She got a B.Sc. in Technical Chemistry and an M.Sc. in Computational Science and Engineering from TU Wien, where she wrote her master's thesis in the Heid Lab on flow matching for transition state prediction. Before returning to the lab, she gained research experience in India, at voestalpine and at a Viennese climate-tech start-up, and spent a spring in China as a consulting intern. Outside of the lab, she enjoys yoga, bouldering and learning new languages.",
+    ],
+    links: {
+      github: 'https://github.com/astro-stevie',
+      linkedin: 'https://www.linkedin.com/in/stephanie-gstoettenmayr-727063178/',
+    },
+  },
 ];
 
 // Group headings shown above each section, in display order.
 export const groupSections: { group: Group; id: string; heading: string }[] = [
   { group: 'postdoc', id: 'grp-postdoc', heading: 'Postdoctoral Researchers' },
   { group: 'phd', id: 'grp-phd', heading: 'Ph.D. Students' },
-  { group: 'project', id: 'grp-project', heading: 'Project Students' },
+  { group: 'project', id: 'grp-project', heading: 'Visiting Researchers & Students' },
 ];
 
 // Alumni, grouped by the year each person left (newest first). Reuses the
@@ -259,8 +288,6 @@ export const alumni: { year: string; people: { name: string; note: string }[] }[
       { name: 'Christoph Klösch', note: 'Internship, University of Vienna' },
       { name: 'Philip Kamper', note: 'B.Sc. thesis, TU Wien' },
       { name: 'Marton Szamecz', note: 'Student assistant, TU Wien' },
-      { name: 'Stephanie Gstoettenmayr', note: 'M.Sc. thesis, TU Wien' },
-      { name: 'Giulia Giugliano', note: 'Visiting Ph.D. student from the University of Bologna' },
     ],
   },
   {

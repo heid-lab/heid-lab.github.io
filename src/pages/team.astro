@@ -58,7 +58,7 @@ import { members, groupSections, alumni, pi } from '../data/team';
       <div class="section-head">
         <p class="eyebrow">Who we are</p>
         <h2>The team</h2>
-        <p>Meet our diverse team of postdocs, Ph.D. students, and project students, with backgrounds ranging from theoretical and wet-lab chemistry to computer science and mathematics.</p>
+        <p>Meet our diverse team of postdocs, Ph.D. students, visiting researchers, and students, with backgrounds ranging from theoretical and wet-lab chemistry to computer science and mathematics.</p>
       </div>
 
       <!-- Filter tabs (JS-enhanced; hidden without JS) -->
@@ -66,7 +66,7 @@ import { members, groupSections, alumni, pi } from '../data/team';
         <li><button type="button" data-filter="all" aria-pressed="true">All</button></li>
         <li><button type="button" data-filter="postdoc" aria-pressed="false">Postdocs</button></li>
         <li><button type="button" data-filter="phd" aria-pressed="false">Ph.D. Students</button></li>
-        <li><button type="button" data-filter="project" aria-pressed="false">Project Students</button></li>
+        <li><button type="button" data-filter="project" aria-pressed="false">Visiting Researchers &amp; Students</button></li>
       </ul>
 
       {groupSections.map((section) => (
@@ -158,5 +158,36 @@ import { members, groupSections, alumni, pi } from '../data/team';
         btn.addEventListener('click', () => applyFilter(btn.dataset.filter ?? 'all'));
       });
     }
+
+    // Masonry for the team cards (see .team-grid--masonry in style.css): no
+    // gaps under shorter cards, while the order (the order people joined)
+    // still reads roughly left to right, top to bottom. Each card spans as
+    // many 4px grid rows as it is tall, plus the gap. Re-run whenever the grid
+    // or a card changes size: window resize (the gap scales with it), fonts
+    // loading, or a group shown again by the filter. With a single column the
+    // cards simply stack in order.
+    const ROW = 4; // px, must match grid-auto-rows in .team-grid--masonry
+    document.querySelectorAll<HTMLElement>('.team-grid').forEach((grid) => {
+      const cards = Array.from(grid.querySelectorAll<HTMLElement>('.team-card'));
+      const layout = () => {
+        if (!grid.offsetWidth) return; // group hidden by the filter
+        const style = getComputedStyle(grid);
+        if (style.gridTemplateColumns.split(' ').length < 2) {
+          grid.classList.remove('team-grid--masonry');
+          cards.forEach((card) => card.style.removeProperty('grid-row-end'));
+          return;
+        }
+        const gap = parseFloat(style.columnGap) || 0;
+        const heights = cards.map((card) => card.offsetHeight); // read all, then write
+        grid.classList.add('team-grid--masonry');
+        cards.forEach((card, i) => {
+          card.style.gridRowEnd = `span ${Math.ceil((heights[i] + gap) / ROW)}`;
+        });
+      };
+      layout();
+      const observer = new ResizeObserver(layout);
+      observer.observe(grid);
+      cards.forEach((card) => observer.observe(card));
+    });
   </script>
 </Layout>

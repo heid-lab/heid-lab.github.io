@@ -12,7 +12,7 @@ const avatarClass = ['team-card-avatar', member.avatar && `team-card-avatar--${m
   .filter(Boolean)
   .join(' ');
 ---
-<li id={slug(member.name)} class:list={['team-card', { 'team-card--colbreak': member.colbreak }]}>
+<li id={slug(member.name)} class="team-card">
   <div class="team-card-head">
     <div class={avatarClass}>
       {member.photo ? (
