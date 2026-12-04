@@ -243,6 +243,20 @@ export const members: Member[] = [
     },
   },
   {
+    name: 'Giulia Giugliano',
+    role: 'Visiting Ph.D. Student · University of Bologna · ERC project',
+    group: 'project',
+    photo: 'giulia-giugliano.jpg',
+    avatar: 'zoom-sm',
+    bio: [
+      "Giulia Giugliano studied Chemistry at the University of Bologna in Italy, where she obtained both her bachelor's and master's degrees. Her master's thesis combined computational and experimental approaches to investigate fullerene–protein interactions for photodynamic therapy applications. She then pursued a Ph.D. in Data Science and Computation at the University of Bologna. Her doctoral research integrates molecular mechanics, quantum mechanical methods, and machine learning to accelerate the discovery and development of novel photosensitizers for photodynamic therapy, combining large-scale virtual screening with the prediction of molecular and photophysical properties. During her Ph.D., she spent six months in the research group of Prof. Julia Westermayr at Leipzig University, where she worked on the development of machine learning models for predicting excited-state properties of organic molecules. She subsequently joined the research group of Prof. Esther Heid at TU Wien as a visiting researcher for a month, where she developed a flow-matching approach to predict triplet-state molecular geometries directly from ground-state structures. Her research interests focus on the development and application of machine learning methods for molecular modeling, excited-state chemistry, and computational molecular discovery.",
+    ],
+    links: {
+      github: 'https://github.com/GiuliaGiugliano',
+      scholar: 'https://scholar.google.com/citations?user=46UKFjcAAAAJ&hl=en',
+    },
+  },
+  {
     name: 'Stephanie Gstoettenmayr',
     role: 'Project Assistant · ERC project',
     group: 'project',
@@ -255,17 +269,6 @@ export const members: Member[] = [
       linkedin: 'https://www.linkedin.com/in/stephanie-gstoettenmayr-727063178/',
     },
   },
-  /* Hidden for now: remove the comment markers to show her card again.
-  {
-    name: 'Giulia Giugliano',
-    role: 'Visiting Ph.D. Student · University of Bologna · ERC project',
-    group: 'project',
-    photoTodo: 'add imgs/team_members/giulia-giugliano.jpg',
-    bio: [
-      'Giulia Giugliano is a Ph.D. student at the University of Bologna. After a first visit earlier in 2026, she is back in the Heid Lab for another research stay on excited states.',
-    ],
-  },
-  */
 ];
 
 // Group headings shown above each section, in display order.
@@ -285,7 +288,6 @@ export const alumni: { year: string; people: { name: string; note: string }[] }[
       { name: 'Christoph Klösch', note: 'Internship, University of Vienna' },
       { name: 'Philip Kamper', note: 'B.Sc. thesis, TU Wien' },
       { name: 'Marton Szamecz', note: 'Student assistant, TU Wien' },
-      { name: 'Giulia Giugliano', note: 'Visiting Ph.D. student from the University of Bologna' },
     ],
   },
   {
