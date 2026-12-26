@@ -32,16 +32,14 @@ export interface NewsItem {
   images?: NewsImage[];
 }
 export const news: NewsItem[] = [
-  /*
-   {
+  {
     date: "2027-01",
     title: "A new student joins the group",
-    body: 'One more new face before the year is over! Please welcome:' +
+    body: 'We\'re excited to welcome a new student to the lab right at the start of the year:' +
       '<ul>' +
       '<li><strong>Clara</strong> — joining for a research internship with Jasper about comparative reaction property prediction</li>' +
       '</ul>'
   },
-  */
   /*
   {
     date: "2026-12-10",
@@ -49,6 +47,16 @@ export const news: NewsItem[] = [
     body: 'Another great year at the Heid Lab is in the books, and of course we had to celebrate! Good food, drinks and even better company made for a wonderful evening to look back on everything we achieved and to look ahead to the new year. The highlight: the very first official Heid Lab awards, handed out to our most outstanding members!'
   },
   */
+  {
+    date: "2026-12-21",
+    title: "Esther explains AI calorie counting in the Kurier",
+    body: 'Snap a photo of your plate of Christmas cookies, and a chatbot tells you the calories. But how does that work? In an article on futurezone, part of the Kurier, Esther explains how the AI recognizes the cookies, estimates their weight and even guesses a recipe to work out the nutrients, and why the size of your plate can throw off the result. Read the full article <a href="https://futurezone.at/science/kalorienzaehlen-ki-ernaehrungstracking-gesundheit-naehrwerte/403208460">here</a> (in German).'
+  },
+  {
+    date: "2026-12-04",
+    title: "Max opens the first theoretical chemistry JCF-Lunchtalk",
+    body: 'Max had the honor of being the very first speaker at the first ever JCF-Lunchtalk on theoretical chemistry, organized by the JungesChemieForum of the GDCh. In his talk "Data as the Rate-Limiting Step in Chemical Reaction Machine Learning", he showed why data is the real bottleneck in our field, and the audience kept him busy with lots of detailed questions afterwards. A real pleasure to be part of this new session!'
+  },
   {
     date: "2026-12-02",
     title: "Esther receives the Dr. Ernst Fehrer Prize",
